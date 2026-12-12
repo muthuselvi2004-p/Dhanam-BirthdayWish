@@ -1,0 +1,387 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Happy Birthday Dhanam ❤️</title>
+
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Georgia', serif;
+    background: linear-gradient(135deg, #fff0f5, #f3e5f5, #ffe4ec);
+    color: #5c3150;
+    overflow-x: hidden;
+    text-align: center;
+}
+
+section {
+    padding: 80px 20px;
+}
+
+.hero {
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    position: relative;
+}
+
+.hero h1 {
+    font-size: clamp(38px, 8vw, 75px);
+    color: #c2185b;
+    margin: 20px;
+    animation: fadeIn 2s ease;
+}
+
+.hero p {
+    font-size: 20px;
+    letter-spacing: 2px;
+}
+
+.heart {
+    font-size: 55px;
+    animation: heartbeat 1.5s infinite;
+}
+
+button {
+    background: #d63384;
+    color: white;
+    border: none;
+    padding: 15px 30px;
+    border-radius: 30px;
+    font-size: 17px;
+    cursor: pointer;
+    margin-top: 25px;
+    transition: 0.3s;
+}
+
+button:hover {
+    background: #9c1452;
+    transform: scale(1.08);
+}
+
+h2 {
+    font-size: 38px;
+    color: #c2185b;
+    margin-bottom: 25px;
+}
+
+.photo {
+    width: 270px;
+    height: 330px;
+    object-fit: cover;
+    border: 8px solid white;
+    border-radius: 150px 150px 20px 20px;
+    box-shadow: 0 10px 35px #d88bad;
+    margin: 25px;
+}
+
+.message {
+    max-width: 750px;
+    margin: auto;
+    padding: 35px;
+    background: rgba(255,255,255,0.75);
+    border-radius: 25px;
+    box-shadow: 0 8px 25px #e8b8ce;
+    font-size: 19px;
+    line-height: 1.9;
+}
+
+.nickname-container {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+
+.nickname {
+    background: white;
+    padding: 25px 35px;
+    border-radius: 20px;
+    font-size: 23px;
+    color: #c2185b;
+    box-shadow: 0 5px 20px #e8b8ce;
+}
+
+.surprise {
+    display: none;
+    font-size: 22px;
+    line-height: 1.8;
+    margin: 30px auto;
+    max-width: 700px;
+    background: white;
+    padding: 30px;
+    border-radius: 20px;
+}
+
+footer {
+    background: #c2185b;
+    color: white;
+    padding: 30px;
+    font-size: 17px;
+}
+
+@keyframes heartbeat {
+    0%, 100% { transform: scale(1); }
+    50% { transform: scale(1.2); }
+}
+
+@keyframes fadeIn {
+    from { opacity: 0; transform: translateY(30px); }
+    to { opacity: 1; transform: translateY(0); }
+}
+
+.floating {
+    position: fixed;
+    bottom: -30px;
+    font-size: 24px;
+    animation: floatUp 7s linear infinite;
+    pointer-events: none;
+    z-index: 10;
+}
+
+@keyframes floatUp {
+    to {
+        transform: translateY(-110vh) rotate(360deg);
+        opacity: 0;
+    }
+}
+
+html {
+    scroll-behavior: smooth;
+}
+</style>
+</head>
+
+<body>
+
+<!-- HERO SECTION -->
+<section class="hero">
+
+    <div class="heart">💗</div>
+
+    <p>A SPECIAL DAY FOR A SPECIAL PERSON</p>
+
+    <h1>Happy Birthday<br>Dhanam!</h1>
+
+    <p>My Padhma Sri | My Pinky | My 107</p>
+
+    <button onclick="document.getElementById('memories').scrollIntoView()">
+        Open Your Surprise 💌
+    </button>
+
+</section>
+
+
+<!-- PHOTO SECTION -->
+<section id="memories">
+
+    <h2>Someone Very Special ❤️</h2>
+
+    <img src="dhanam.jpg" alt="Dhanam's Photo" class="photo"
+         onerror="this.style.display='none';">
+
+    <p style="font-size:22px;">
+        Beautiful smile, beautiful heart! 🦋
+    </p>
+
+</section>
+
+
+<!-- FRIENDSHIP MESSAGE -->
+<section>
+
+    <h2>Not Just a Friend... 🥹</h2>
+
+    <div class="message">
+
+        Some people come into our lives and become
+        more special than words can explain.
+
+        <br><br>
+
+        You are one of those people, Dhanam.
+
+        <br><br>
+
+        During my bad times, you were there beside me.
+        You supported me, understood me and stayed
+        with me when I needed someone the most.
+
+        <br><br>
+
+        You are not just a good friend to me.
+        You are like a sister, and I am genuinely
+        lucky to have you in my life.
+
+        <br><br>
+
+        I may not express everything every day,
+        but you mean a lot to me.
+
+        <br><br>
+
+        Thank you for being YOU! ❤️
+
+    </div>
+
+</section>
+
+
+<!-- NICKNAMES -->
+<section>
+
+    <h2>My Favourite Names For You! 💕</h2>
+
+    <div class="nickname-container">
+
+        <div class="nickname">🌸 Padhma Sri</div>
+
+        <div class="nickname">🎀 Pinky</div>
+
+        <div class="nickname">💗 107</div>
+
+    </div>
+
+</section>
+
+
+<!-- SURPRISE MESSAGE -->
+<section>
+
+    <h2>A Little Surprise For You 🎁</h2>
+
+    <p>You have one special message waiting for you!</p>
+
+    <button onclick="showSurprise()">
+        Click Here ❤️
+    </button>
+
+    <div class="surprise" id="surprise">
+
+        Dear Dhanam,
+
+        <br><br>
+
+        No matter where life takes us,
+        I hope our bond always remains the same.
+
+        <br><br>
+
+        Keep smiling, keep shining and keep being
+        the wonderful person you are.
+
+        <br><br>
+
+        I wish all your dreams come true.
+
+        <br><br>
+
+        Once again, Happiest Birthday
+        my Pinky! 🥹💗
+
+        <br><br>
+
+        Lots of Love! ❤️
+
+    </div>
+
+</section>
+
+
+<!-- FINAL -->
+<section class="hero" style="min-height:70vh;">
+
+    <div class="heart">🎂</div>
+
+    <h1>Happy Birthday<br>Pinky!</h1>
+
+    <p>13 • 12 • 2004</p>
+
+    <p style="margin-top:20px;">
+        Forever Special. Forever My Sister. ❤️
+    </p>
+
+</section>
+
+
+<footer>
+    Made with ❤️ for Dhanam <br><br>
+    From Someone Who Is Lucky To Have You!
+</footer>
+
+
+<!-- MUSIC -->
+<audio id="music" loop>
+    <source src="birthday.mp3" type="audio/mpeg">
+</audio>
+
+<script>
+
+function showSurprise() {
+
+    let surprise = document.getElementById("surprise");
+
+    surprise.style.display = "block";
+
+    surprise.scrollIntoView({
+        behavior: "smooth",
+        block: "center"
+    });
+
+    createConfetti();
+}
+
+function createConfetti() {
+
+    const emojis = ["💗", "💕", "🌸", "✨", "🎉"];
+
+    for (let i = 0; i < 35; i++) {
+
+        let heart = document.createElement("div");
+
+        heart.className = "floating";
+
+        heart.innerHTML =
+            emojis[Math.floor(Math.random() * emojis.length)];
+
+        heart.style.left = Math.random() * 100 + "vw";
+
+        heart.style.animationDuration =
+            (4 + Math.random() * 4) + "s";
+
+        document.body.appendChild(heart);
+
+        setTimeout(() => heart.remove(), 8000);
+    }
+}
+
+// Background floating hearts
+
+setInterval(() => {
+
+    let heart = document.createElement("div");
+
+    heart.className = "floating";
+    heart.innerHTML = "💗";
+
+    heart.style.left = Math.random() * 100 + "vw";
+
+    document.body.appendChild(heart);
+
+    setTimeout(() => heart.remove(), 7000);
+
+}, 1200);
+
+</script>
+
+</body>
+</html>
